@@ -1,1 +1,1 @@
-SSN Attendance Tracker — CAT 1 excludes TCP; CAT 2 TCP is cumulative; final overall includes TCP across both periods. Deploy via Settings > Pages > main / root. Personal data stays in browser storage.
+SSN Attendance Tracker v3. Daily records, calendar, subjects, overall, settings, local backups. CAT 1 excludes TCP from overall; final includes TCP. CAT 2 TCP cumulative. Existing v2 totals migrate without dates. Reminder only while open. Export backups externally. Default planning target 75%, not official eligibility.
