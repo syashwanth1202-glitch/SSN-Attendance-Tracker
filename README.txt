@@ -1,0 +1,1 @@
+SSN Attendance Tracker — CAT 1 excludes TCP; CAT 2 TCP is cumulative; final overall includes TCP across both periods. Deploy via Settings > Pages > main / root. Personal data stays in browser storage.
